@@ -63,8 +63,8 @@ export const JOBS: Array<Experience> = [
     },
     {
         item: {
-            company: "AI Practice",
-            id: "aipractice",
+            company: "Feelsgood",
+            id: "feelsgood",
             logoShape: LOGO_SHAPE.circle,
             descriptionsAmount: 4,
             period: {
