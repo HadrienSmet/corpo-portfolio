@@ -3,7 +3,6 @@ import { MouseEvent, ReactNode, useState } from "react";
 import {
     Aws,
     Docker,
-    Express,
     MongoDB,
     NextJS,
     NodeJs,
@@ -11,6 +10,7 @@ import {
     Sass,
     SvgReact,
     TypeScript,
+    ViteJs,
     VueJs,
 } from "@/assets";
 import { useElementVisibility } from "@/hooks";
@@ -57,8 +57,8 @@ const STACKS: Array<StackWithLabelProps> = [
         icon: <PostgreSQL {...ICON_PROPS} />,
     },
     {
-        label: "Express",
-        icon: <Express {...ICON_PROPS} />,
+        label: "Vite JS",
+        icon: <ViteJs {...ICON_PROPS} />,
     },
     {
         label: "Vue JS",

@@ -1,6 +1,5 @@
 export * from "./Aws";
 export * from "./Docker";
-export * from "./Express";
 export * from "./MongoDb";
 export * from "./NextJs";
 export * from "./NodeJs";
@@ -8,4 +7,5 @@ export * from "./PostgreSql";
 export * from "./React";
 export * from "./Sass";
 export * from "./TypeScript";
+export * from "./ViteJs";
 export * from "./VueJs";
