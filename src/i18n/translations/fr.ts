@@ -11,7 +11,7 @@ export const fr = {
                 },
                 description: {
                     "0": "Salut ! Je suis développeur full-stack basé à Bruxelles, je code le jour et je rêve en JavaScript la nuit. Le français est ma langue maternelle, mais je parle aussi couramment anglais tout en ayant de bonnes bases de néerlandais.",
-                    "1": "J'ai commencé à apprendre le développement web il y a 4 ans par moi-même le soir en rentrant du travail. Et je me suis très vite découvert une nouvelle passion !",
+                    "1": "J'ai commencé à apprendre le développement web en autodidacte en 2021, le soir en rentrant du travail, et je me suis très vite découvert une nouvelle passion. Depuis, j'en ai fait mon métier : en startup, puis sur des plateformes SaaS en production, j'ai pu travailler sur toutes les couches d'une application, de l'interface jusqu'à l'infrastructure cloud.",
                     "2": "J’adore voyager et découvrir de nouvelles cultures, et j’espère avoir un jour l’opportunité de vivre et travailler à l’étranger. En plus du développement web, j’aime apprendre de nouvelles choses et lire de la philosophie.",
                     "3": "Je suis une personne positive, optimiste et dynamique, toujours prêt à relever de nouveaux défis et à apprendre. Je suis enthousiaste à l’idée de mettre mes compétences et mon énergie au service d’une entreprise et de projets passionnants.",
                 },
@@ -59,14 +59,33 @@ export const fr = {
             title: "Envie de travailler ensemble ?",
         },
         experiences: {
+            ffg: {
+                title: "Développeur Full-Stack",
+                descriptions: {
+                    0: "Au sein de Funds for Good, j’ai contribué pendant trois mois au développement de FFG Impact, une application SaaS multi-tenant (web et PWA) qui permet de découvrir les projets à impact social soutenus par la fondation. J’ai participé à toutes les couches du produit, de l’interface utilisateur jusqu’à l’infrastructure AWS.",
+                    1: "Côté front-end (React, TypeScript, Mantine), j’ai conçu l’expérience de découverte des projets : une carte interactive Google Maps avec clustering et cadrage automatique, une vue liste et des panneaux coulissants adaptés au mobile, des filtres combinables, une barre de recherche avec suggestions (y compris par code postal), des favoris et le partage sur les réseaux sociaux. J’ai rendu l’application installable en PWA (QR code, parcours dédié iOS, notifications de mise à jour) et multilingue (français, néerlandais, anglais). J’ai aussi développé un back-office d’administration : tableau de bord analytique exportable en Excel, suivi des tâches planifiées, gestion des contenus, des vidéos et des traductions.",
+                    2: "Côté back-end, j’ai construit sur AWS (Lambda, DynamoDB, S3, CloudFront, API Gateway, CDK) le pipeline de synchronisation des projets depuis l’API Wikiflow. Il détecte les modifications et les suppressions grâce à un hachage déterministe, se protège contre les timeouts et les exécutions concurrentes, et inclut un module de traduction automatique par IA avec mémoire de traduction, traitement par lots et limitation de débit. J’ai également mis en place la compression des données stockées, la diffusion sécurisée des vidéos, l’authentification Google avec gestion des refresh tokens, la mise en cache, les domaines personnalisés et le durcissement de la sécurité (protection SSRF).",
+                    3: "Ce projet m’a permis de porter une application de bout en bout, de la modélisation des données jusqu’au détail des interactions. J’ai pu combiner mon goût pour les interfaces soignées avec une vraie maîtrise des architectures cloud serverless, au service d’un produit à impact.",
+                },
+            },
             future: "Vous serez peut-être ma prochaine expérience !",
             reachup: {
                 title: "Développeur Front-end",
                 descriptions: {
-                    0: "En tant que développeur Full-Stack avec une forte spécialisation en développement Front-End, j’ai passé les deux dernières années à contribuer au sein d’une startup dynamique, où j’ai joué un rôle clé dans la conception et l’optimisation de l’expérience utilisateur.",
+                    0: "En tant que développeur Full-Stack avec une forte spécialisation en développement Front-End, j’ai passé deux années à contribuer au sein d’une startup dynamique, où j’ai joué un rôle clé dans la conception et l’optimisation de l’expérience utilisateur.",
                     1: "Côté front-end, j’ai conçu et développé de nouvelles pages, composants et formulaires, en veillant à offrir une expérience fluide et responsive sur tous les appareils. J’ai pris en charge des fonctionnalités telles que le mode hors ligne, les mises à jour de l’interface, l’affichage des e-mails et la gestion des versions de l’application, tout en m’efforçant de produire un code propre, maintenable et évolutif. J’ai également amélioré certaines logiques existantes en optimisant les appels réseau et la gestion des états pour limiter les re-rendus et améliorer les performances globales.",
                     2: "Au-delà du front-end, j’ai élargi mon champ de compétences vers le back-end, en travaillant en profondeur avec AWS pour développer des pipelines de traitement de données, interagir avec des bases de données et intégrer divers systèmes. J’ai mis en œuvre des traitements par lots, des stratégies de chiffrement et des améliorations de l’infrastructure cloud, démontrant ainsi ma capacité à faire le lien entre les technologies front-end et back-end.",
                     3: "J’évolue avec aisance dans des environnements collaboratifs, j’apprécie relever des défis techniques complexes, et je suis passionné par la création d’interfaces utilisateur de qualité, qui renforcent l’engagement et les performances.",
+                },
+            },
+            aipractice: {
+                title: "Développeur Full-Stack",
+                descriptions: {
+                    0: "Chez AI Practice, je développe Rise-Up, une plateforme SaaS multi-tenant pour les chaînes de restaurants. Elle fournit des indicateurs opérationnels quasi en temps réel aux gérants, aux multi-franchisés, aux directeurs régionaux et aux sièges. La plateforme repose sur une seule base de code paramétrée par client : chaque client est déployé dans un environnement AWS entièrement isolé, avec son identité visuelle, ses données et ses applications.",
+                    1: "Côté front-end (React 19, TypeScript, Vite, Mantine), je travaille sur deux applications web installables en PWA et traduites en cinq langues. La première est l'application Rise-Up : indicateurs de ventes, challenges entre restaurants, et un module de rapports avec catalogue, exécution à l'écran, tableaux triables, tableaux de bord et export en classeurs Excel. La seconde est un back-office d'administration : gestion des utilisateurs et des actions groupées, création guidée des comptes, groupes de permissions, périmètres définis sur l'arbre de l'organisation, journaux paginés et console de données. Ces applications partagent un socle commun qui gère l'authentification, la session, la télémétrie, les thèmes générés par client et les mises à jour du service worker.",
+                    2: "Côté back-end, je développe sur une architecture serverless AWS (Lambda, API Gateway, DynamoDB avec ElectroDB, Cognito, Athena, S3, SES, CDK), décrite par un contrat OpenAPI. J'ai notamment construit le système d'abonnements aux rapports : planification, génération des fichiers, envoi par e-mail ou dépôt SFTP, suspension automatique des abonnements inutilisés et signalement des envois en échec. J'ai aussi travaillé sur le contrôle d'accès à plusieurs niveaux (rôles, appartenance aux espaces de travail, accès par application, périmètre organisationnel) et sur la publication de configurations versionnées depuis des dépôts GitHub, validées structurellement et par un contrôle SQL avant leur mise en ligne sans redéploiement.",
+                    3: "Je travaille aussi sur l'outillage et la qualité : tests Vitest, tests de synthèse de l'infrastructure, scripts d'exploitation, déploiements orchestrés par client et par environnement, et un usage intensif d'agents d'IA pour le développement. Je les encadre par des plans d'implémentation, des revues de code et des règles écrites partagées.",
+                    4: "Cette expérience m'a appris à faire évoluer un produit B2B exigeant, en production chez plusieurs clients. La sécurité et l'isolation des données y passent avant tout, et chaque fonctionnalité doit rester simple à utiliser pour des équipes opérationnelles sur le terrain.",
                 },
             },
             title: "Expériences professionnelles",
@@ -180,6 +199,10 @@ export const fr = {
             aboutMe: "Perso",
             aboutWork: "Pro",
             home: "Accueil",
+        },
+        settings: {
+            language: "Langue",
+            theme: "Thème",
         },
     },
 };

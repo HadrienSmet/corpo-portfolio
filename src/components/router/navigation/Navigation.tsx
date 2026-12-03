@@ -5,6 +5,8 @@ import { Link } from "react-router";
 import { Hiking, Home, Work } from "@/assets";
 import { useCssVariable } from "@/hooks";
 
+import { LocaleSelect, ThemeToggler } from "../../design";
+
 import { ROUTES } from "../routes";
 import { getLocalizedPath } from "../router.utils";
 
@@ -84,6 +86,12 @@ export const Navigation = ({ close, isOpen }: NavigationProps) => {
                     close={close}
                 />
             ))}
+            <div className="navigation__settings">
+                <span>{t("settings.theme")}</span>
+                <ThemeToggler containerWidth={60} />
+                <span>{t("settings.language")}</span>
+                <LocaleSelect onBackground />
+            </div>
         </div>
     );
 };

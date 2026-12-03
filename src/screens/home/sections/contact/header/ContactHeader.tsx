@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 
 import { Github, Linkedin } from "@/assets";
+import { getCvPath } from "@/data";
 import { useCssVariable } from "@/hooks";
 
 import "./contactHeader.scss";
@@ -47,10 +48,7 @@ export const ContactHeader = () => {
                     <Linkedin color={mainText} />
                 </a>
                 <a
-                    href={i18n.language === "en"
-                        ? "/docs/cv_hadrien-smet_fullstack-developer.pdf"
-                        : "/docs/cv_hadrien-smet_developpeur-fullstack.pdf"
-                    }
+                    href={getCvPath(i18n.language)}
                     download
                 >
                     {t("contact.curriculum")}

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 
-import { LocaleSelect, Modal, MODAL_TYPES, Navigation, ThemeToggler } from "@/components";
+import { Modal, MODAL_TYPES, Navigation } from "@/components";
 import { LOCKED_VIEW, useHeaderContext } from "@/contexts";
 
 import "./header.scss";
@@ -47,8 +47,6 @@ export const Header = () => {
         <header className="header" ref={headerRef}>
             <span>Hadrien Smet</span>
             <div className="header-actions">
-                <ThemeToggler containerWidth={60} />
-                <LocaleSelect onBackground />
                 <button
                     ref={buttonRef}
                     className="menu button-styleless"

@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 
 import { Download } from "@/assets";
+import { getCvPath } from "@/data";
 import { useCssVariable, useElementVisibility } from "@/hooks";
 
 import "./sectionIntro.scss";
@@ -29,10 +30,7 @@ export const SectionIntro = () => {
                 ref={linkRef}
             >
                 <a
-                    href={i18n.language === "en"
-                        ? "/docs/cv_hadrien-smet_fullstack-developer.pdf"
-                        : "/docs/cv_hadrien-smet_developpeur-fullstack.pdf"
-                    }
+                    href={getCvPath(i18n.language)}
                     download
                 >
                     <Download color={iconClr} />

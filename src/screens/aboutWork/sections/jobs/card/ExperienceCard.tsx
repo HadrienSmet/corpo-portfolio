@@ -27,7 +27,7 @@ export const ExperienceCard = (props: JobItem & { itemHeight: number; }) => {
         >
             <div className="experience-card__header">
                 <div className="experience-card__company">
-                    <div className="experience-card__company-logo">
+                    <div className={`experience-card__company-logo ${props.logoShape}`}>
                         <img
                             src={`/images/${props.id}/${props.id}-logo.webp`}
                             alt={`Logo ${props.company}`}
@@ -43,7 +43,16 @@ export const ExperienceCard = (props: JobItem & { itemHeight: number; }) => {
             </div>
             <div className="experience-card__content">
                 <h3>{t(`experiences.${props.id}.title`)}</h3>
-                <em>{props.stacks.join(", ")}.</em>
+                <ul className="experience-card__stacks">
+                    {props.stacks.map((stack) => (
+                        <li
+                            className="experience-card__stack"
+                            key={stack}
+                        >
+                            {stack}
+                        </li>
+                    ))}
+                </ul>
                 <div className="experience-card__descriptions">
                     {descriptions.map((description, index) => (
                         <p key={`${props.id}-${index}`}>{description}</p>
