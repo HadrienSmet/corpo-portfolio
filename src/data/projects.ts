@@ -97,7 +97,7 @@ export const ONLINE_PROJECTS: Record<string, ProjectType> = {
             },
         ],
         links: {
-            client: "https://github.com/HadrienSmet/interpetors_monorepo.git",
+            client: "https://github.com/HadrienSmet/InterPrep.git",
             prod: "https://interpreter-app.eu/"
         },
         period: "2025/07",
