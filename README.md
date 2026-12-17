@@ -1,69 +1,67 @@
-# React + TypeScript + Vite
+# Hadrien Smet — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio of Hadrien Smet, Full-Stack Software Engineer (React · TypeScript · Node.js · AWS).
 
-Currently, two official plugins are available:
+**Live:** https://hadri-smet-portfolio.netlify.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Pages: home, about me (background, hobbies, soft skills), about my work (experience, projects, tech stack) and a contact form.
+- Available in English, French and Dutch (i18next), with locale-prefixed routes (`/en/...`, `/fr/...`, `/nl/...`).
+- Light and dark themes.
+- Project pages with screenshot carousels and videos.
+- Downloadable CV in each language (`public/docs`).
+- Contact form that sends emails through [EmailJS](https://www.emailjs.com/), with no backend.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Stack
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+React 19 · TypeScript · Vite · React Router 7 · i18next · SCSS · EmailJS · deployed on Netlify.
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+## Project structure
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+src/
+  app/          # App root and global styles
+  screens/      # Pages: home, aboutMe, aboutWork
+  layout/       # Header, footer, background
+  components/   # Design system (buttons, carousel, modal, selects, togglers) and router
+  contexts/     # Locale, theme and header state
+  data/         # Content: experiences, projects, hobbies, CV links
+  i18n/         # Translations (en, fr, nl)
+  hooks/, types/, assets/
+public/
+  docs/         # CV in PDF
+  images/       # Screenshots and illustrations
+  _redirects    # Netlify SPA fallback
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Text content lives in `src/i18n/translations/*.ts`; the structure of experiences and projects lives in `src/data/`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Getting started
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Requirements: Node.js 20+ and pnpm.
+
+```bash
+pnpm install
+pnpm dev        # http://localhost:5173
+pnpm build      # type-check and production build in dist/
+pnpm lint
 ```
+
+### Environment variables
+
+The contact form needs an EmailJS account. Create a `.env` file at the root:
+
+```bash
+VITE_SERVICE_ID=<emailjs-service-id>
+VITE_TEMPLATE_ID=<emailjs-template-id>
+VITE_PUBLIC_KEY=<emailjs-public-key>
+```
+
+These values end up in the client bundle; EmailJS public keys are designed for that.
+Without them, the rest of the site works but the form does not send anything.
+
+## Deployment
+
+Netlify builds the site from `main` (`pnpm build`, publish directory `dist`).
+`public/_redirects` sends every route to `index.html` so that client-side routes survive a reload.
